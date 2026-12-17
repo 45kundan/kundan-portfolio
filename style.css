@@ -3,3 +3,23 @@
 @media(max-width:390px){.hero h1{font-size:55px}.hero-actions{flex-wrap:wrap}.float-chip{font-size:9px}.chip-java{right:0}.chip-spring{left:-4px}.code-body{font-size:8px}.project-card{grid-template-columns:18px 1fr}.project-number{font-size:9px}}
 
 .contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;position:relative;z-index:1}.contact-email{font:11px 'DM Mono',monospace;color:#c4b5fd;margin:18px 0 0;position:relative;z-index:1}.contact-note{position:relative;z-index:1}
+/* Resume Download Button */
+.resume-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: 1px solid #8b5cf6;
+    border-radius: 8px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #7c3aed, #4f46e5);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.resume-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+}
